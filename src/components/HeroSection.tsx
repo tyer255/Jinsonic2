@@ -35,7 +35,7 @@ export function HeroSection({
 
   return (
     <section className="relative mx-auto max-w-[1440px] px-6 pt-5 pb-9 sm:px-10 lg:px-10 lg:pt-8 lg:pb-11">
-      <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[448px_minmax(0,1fr)] xl:grid-cols-[472px_minmax(0,1fr)] lg:gap-4">
+      <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[415px_minmax(0,1fr)] xl:grid-cols-[482px_minmax(0,1fr)] lg:gap-5">
         {/* Left Copy & Download CTAs */}
         <div className="space-y-4">
           <div>
@@ -47,10 +47,10 @@ export function HeroSection({
 
           <h1
             aria-label="Download Jin Sonic"
-            className="font-display flex flex-wrap items-baseline gap-x-3 text-[38px] sm:text-[44px] lg:text-[46px] xl:text-[50px] font-bold tracking-[-0.025em] leading-[1.06] text-white lg:flex-nowrap lg:whitespace-nowrap"
+            className="font-display flex flex-wrap items-baseline gap-x-3 text-[38px] sm:text-[44px] lg:text-[44px] xl:text-[50px] font-bold tracking-[-0.025em] leading-[1.06] text-white lg:flex-nowrap lg:whitespace-nowrap"
           >
             <span>Download</span>
-            <JinSonicLogo className="h-[44px] sm:h-[52px] lg:h-[56px] xl:h-[60px] w-auto relative top-[0.04em]" />
+            <JinSonicLogo className="h-[44px] sm:h-[52px] lg:h-[52px] xl:h-[60px] w-auto relative top-[0.04em]" />
           </h1>
 
           <p className="max-w-[475px] text-[15px] lg:text-[15.5px] leading-[1.58] text-zinc-300">
@@ -59,7 +59,7 @@ export function HeroSection({
           </p>
 
           {/* Primary & Secondary Download Buttons */}
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 pt-1">
+          <div className="flex flex-wrap xl:flex-nowrap items-center gap-3 pt-1">
             <button
               type="button"
               onClick={() => onStartDownload('windows')}
