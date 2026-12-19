@@ -49,12 +49,12 @@ export function BackgroundVideo() {
         }`}
       />
 
-      {/* Static neutral dark scrim (no blur, no blue tint) for zero-cost contrast */}
+      {/* Even ambient dark scrim so the background video flows seamlessly behind every section */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            'linear-gradient(180deg, rgba(9, 9, 11, 0.45) 0%, rgba(9, 9, 11, 0.58) 50%, rgba(9, 9, 11, 0.88) 100%)',
+            'linear-gradient(180deg, rgba(9, 9, 11, 0.44) 0%, rgba(9, 9, 11, 0.46) 55%, rgba(9, 9, 11, 0.54) 100%)',
         }}
       />
     </div>

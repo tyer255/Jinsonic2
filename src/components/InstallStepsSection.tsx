@@ -27,7 +27,7 @@ export function InstallStepsSection({ onSelectStep }: InstallStepsSectionProps) 
     <section
       id="install-steps"
       aria-labelledby="install-steps-heading"
-      className="perf-section w-full border-y border-white/[0.08] bg-[#0b0b0e]/75"
+      className="perf-section w-full"
     >
       <div className="mx-auto max-w-[1440px] px-6 py-5 sm:px-10 lg:px-12">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-7">
@@ -52,7 +52,7 @@ export function InstallStepsSection({ onSelectStep }: InstallStepsSectionProps) 
                 <button
                   type="button"
                   onClick={() => onSelectStep(index + 1)}
-                  className="butter-box group flex-1 text-left rounded-[10px] border border-white/10 bg-white/[0.04] px-3.5 py-3.5 shadow-[0_8px_20px_rgba(0,0,0,0.3)] cursor-pointer"
+                  className="butter-box group flex-1 text-left rounded-[10px] border border-white/12 bg-black/45 px-3.5 py-3.5 shadow-[0_8px_20px_rgba(0,0,0,0.3)] cursor-pointer"
                 >
                   {/* Step Number Pill Badge */}
                   <span className="absolute -top-2.5 right-3 rounded-full bg-zinc-700/95 border border-white/15 px-2.5 py-0.5 text-[11px] font-bold tabular-nums text-white shadow-sm transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 group-hover:bg-white group-hover:text-zinc-950">

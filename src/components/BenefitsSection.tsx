@@ -22,7 +22,7 @@ export function BenefitsSection() {
     <section
       id="benefits"
       aria-labelledby="benefits-heading"
-      className="perf-section w-full border-b border-white/[0.08] bg-[#0a0a0d]/70"
+      className="perf-section w-full"
     >
       <div className="mx-auto max-w-[1440px] px-6 py-5 sm:px-10 lg:px-12">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-7">
@@ -44,7 +44,7 @@ export function BenefitsSection() {
             {DESKTOP_BENEFITS.map((benefit) => (
               <div
                 key={benefit.id}
-                className="butter-box group rounded-[10px] border border-white/10 bg-white/[0.04] px-4 py-4 shadow-[0_8px_20px_rgba(0,0,0,0.3)]"
+                className="butter-box group rounded-[10px] border border-white/12 bg-black/45 px-4 py-4 shadow-[0_8px_20px_rgba(0,0,0,0.3)]"
               >
                 <div className="flex items-center gap-2">
                   <BenefitIcon name={benefit.iconName} />

@@ -14,10 +14,10 @@ export function Footer({ region, onChangeRegion, onOpenLegal }: FooterProps) {
   const [regionOpen, setRegionOpen] = useState(false);
 
   return (
-    <footer className="perf-section w-full bg-[#08080a]/92 text-zinc-400">
+    <footer className="perf-section w-full text-zinc-300">
       {/* Bottom Legal & Region Strip */}
-      <div className="border-t border-white/[0.07]">
-        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-5 text-[11.5px] text-[#8d9bab] sm:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-12">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.08] py-5 text-[11.5px] text-[#a3b1c2]">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
             {LEGAL_DOCUMENTS.map((doc, idx) => (
               <span key={doc.id} className="inline-flex items-center gap-2">
